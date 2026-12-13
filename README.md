@@ -45,7 +45,7 @@ Each chart has a different purpose. Visual 3 would sit on a dashboard. Visual 1 
 
 #### API key
 
-Do note, there is an exposed API key for Fuel Finder within my code. This is for ease of running the code, though it could (and should) be swapped for a hidden secret. I will regenerate the key when I'm home from the interview!
+Be sure to set your Fuel Finder API key to run the fuel-finder functions.
 
 ### Below I have listed the visuals including their links.
 
