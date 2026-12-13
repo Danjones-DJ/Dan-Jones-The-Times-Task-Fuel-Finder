@@ -92,7 +92,7 @@ Additionally, I would want to make a more granular map. Instead of shading by co
 
 - What else is affected when fuel prices rise? Exploring the wider knock-on effects, e.g., a full fuel-price tracker - what else moves with fuel prices?
 
-[**Use of AI note**]{.underline}
+### Use of AI note
 
 I used Claude as an assistant during this task. I used it to review my code for errors, help write the line that prints the headline figure, tidy up `packages.R`, and check and tighten the wording and formatting of this README. I also used it to confirm the dates of the US–Iran events overlaid on Visual 1, then checked each one myself against news reports. The approach, analysis, data choices and visualisations are my own.
 
