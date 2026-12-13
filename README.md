@@ -82,7 +82,7 @@ Honourable mention: I also made a version of Visual 1 for weekly % change instea
 
 ### With more time?
 
-With more time I'd ideally set up some error handling / catch-alls, and then would try to make it such that this runs daily and creates a time series over time which could be used in dashboards. I understand there is already a Viz for weekly road fuel prices, so maybe including this wouldn't be directly useful.
+With more time I'd ideally set up some error handling / catch-alls, and then would try to make it such that this runs daily and creates a time series over time which could be used in dashboards. I understand there is already a Viz for weekly road fuel prices, so maybe including this wouldn't be directly useful. I would also want to figure our how Michael made this interactive (https://www.thetimes.com/business/companies-markets/article/petrol-prices-uk-government-figures-data-cost-disparity-zqw53th5h) and reproduce, as with Fuel Finder I'm confident it could become a regularly updated dash.
 
 Additionally, I would want to make a more granular map. Instead of shading by county/unitary authority, I'd map the individual stations, coloured by price. For something like petrol stations, I think showing the data geographically is more useful than a ranking table, because that's how people interact with them: you go to the station near you, not the one at the top of a list. Building on this, people could enter their postcode and see a longer time series for their area. If they could pick two dates, they could see how much a 50L tank of petrol would have cost them then versus now, how big the increase is, how this compares to the UK average, and how petrol compares to diesel.
 
