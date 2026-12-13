@@ -1,0 +1,9 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.RData*
+.Rhistory
+.Rproj.user/
+.DS_Store
+.Renviron

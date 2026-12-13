@@ -1,0 +1,13 @@
+
+0) Intro text / explain what this is
+1) Input something; your postcode
+2) This unlocks the rest of the page/article
+- Presumably using some simple dataset which is then filtered to that specific postcode
+- Likely using a solid lookup table, maybe ONS?
+- Standardised line chart with price in postcode, then scaled up area, like borough, then england and wales
+- Then filters to dataset for postcode for a hot/cold dataset
+- Does this at MSOA level, compared to LAD, compared to country
+
+
+
+So, ditto for fuel finder
